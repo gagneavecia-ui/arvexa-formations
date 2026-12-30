@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Arvexa School — Formations Terminale D</title>
+  <meta name="description" content="Cours progressif, méthodes détaillées et exercices corrigés — préparation au Baccalauréat Série D">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    @page { margin: 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #0A0A0A; color: #F5F0E8; -webkit-font-smoothing: antialiased; }
+    .hero { min-height: 60vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(180deg, #0A0A0A 0%, #1A3A2A 100%); text-align: center; padding: 60px 20px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(184,134,11,0.08) 0%, transparent 70%); border-radius: 50%; }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; border: 1px solid rgba(184,134,11,0.4);
+      background: rgba(184,134,11,0.08); color: #D6AE53; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+    h1 { font-family: 'Playfair Display', serif; font-size: clamp(36px, 7vw, 64px); font-weight: 900;
+      background: linear-gradient(135deg, #F5F0E8 0%, #D6AE53 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; line-height: 1.1; margin-bottom: 16px; }
+    .subtitle { font-size: clamp(14px, 3vw, 18px); color: #A1A1AA; max-width: 600px; line-height: 1.6; margin-bottom: 32px; }
+    .cta { display: inline-flex; align-items: center; gap: 8px; padding: 14px 32px; border-radius: 12px;
+      background: linear-gradient(135deg, #B8860B, #D6AE53); color: #0A0A0A; font-weight: 700; font-size: 16px;
+      text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 20px rgba(184,134,11,0.3); }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(184,134,11,0.4); }
+    .section { max-width: 1000px; margin: 0 auto; padding: 60px 20px; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: clamp(24px, 5vw, 36px); font-weight: 700;
+      color: #F5F0E8; margin-bottom: 12px; }
+    .section-sub { color: #A1A1AA; margin-bottom: 36px; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: #191919; border: 1px solid #292929; border-radius: 16px; padding: 24px;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
+    .card:hover { transform: translateY(-4px); border-color: rgba(184,134,11,0.5); box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
+    .card-num { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 900;
+      background: linear-gradient(135deg, #D6AE53, #B8860B); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; line-height: 1; margin-bottom: 12px; }
+    .card h3 { font-size: 18px; font-weight: 700; color: #F5F0E8; margin-bottom: 8px; }
+    .card p { font-size: 13px; color: #A1A1AA; line-height: 1.6; margin-bottom: 12px; }
+    .card .meta { display: flex; gap: 12px; font-size: 11px; color: #71717A; }
+    .card .meta span { display: flex; align-items: center; gap: 4px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 20px; }
+    .feature { background: #111; border: 1px solid #292929; border-radius: 12px; padding: 16px; text-align: center; }
+    .feature .icon { font-size: 28px; margin-bottom: 8px; }
+    .feature p { font-size: 12px; color: #A1A1AA; }
+    .feature strong { display: block; color: #F5F0E8; font-size: 14px; margin-bottom: 4px; }
+    .stats { display: flex; justify-content: center; gap: 40px; margin: 40px 0; flex-wrap: wrap; }
+    .stat { text-align: center; }
+    .stat .num { font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 900; color: #D6AE53; }
+    .stat .lbl { font-size: 12px; color: #71717A; margin-top: 4px; }
+    footer { text-align: center; padding: 40px 20px; border-top: 1px solid #292929; color: #71717A; font-size: 12px; }
+    footer a { color: #D6AE53; text-decoration: none; }
+    @media (max-width: 600px) { .stats { gap: 20px; } .stat .num { font-size: 32px; } }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="badge">Collection BAC — Série D</div>
+    <h1>Arvexa School</h1>
+    <p class="subtitle">Cours progressif, méthodes détaillées et exercices corrigés.<br>Préparation complète à l'épreuve écrite du Baccalauréat.</p>
+    <a href="#cours" class="cta">📚 Découvrir les cours</a>
+    <div class="stats">
+      <div class="stat"><div class="num">4</div><div class="lbl">Chapitres</div></div>
+      <div class="stat"><div class="num">2026</div><div class="lbl">Année scolaire</div></div>
+      <div class="stat"><div class="num">100%</div><div class="lbl">Corrigé</div></div>
+    </div>
+  </div>
+
+  <div class="section" id="cours">
+    <h2 class="section-title">Les chapitres</h2>
+    <p class="section-sub">Chaque chapitre suit la même architecture : notions expliquées progressivement, méthodes numérotées, exemples entièrement corrigés, avertissements sur les pièges, puis exercices gradués.</p>
+    <div class="grid">
+      <div class="card"><div class="card-num">01</div><h3>Nombres complexes</h3><p>Forme algébrique, forme exponentielle, module et argument, équations du second degré dans ℂ, transformations géométriques.</p><div class="meta"><span>📐 8 leçons</span><span>📝 12 exercices</span></div></div>
+      <div class="card"><div class="card-num">02</div><h3>Suites numériques</h3><p>Suites arithmétiques et géométriques, convergence, théorèmes de comparaison, suites adjacentes, raisonnement par récurrence.</p><div class="meta"><span>📐 7 leçons</span><span>📝 10 exercices</span></div></div>
+      <div class="card"><div class="card-num">03</div><h3>Limites, continuité et dérivation</h3><p>Calcul de limites, théorème des valeurs intermédiaires, fonction dérivée, tableau de variations, applications.</p><div class="meta"><span>📐 9 leçons</span><span>📝 15 exercices</span></div></div>
+      <div class="card"><div class="card-num">04</div><h3>Calcul intégral et équations différentielles</h3><p>Primitives, intégrales définies, théorème fondamental, équations du premier et second ordre.</p><div class="meta"><span>📐 8 leçons</span><span>📝 14 exercices</span></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">Le système d'encadrés</h2>
+    <p class="section-sub">Chaque type d'encadré a un rôle précis : il indique immédiatement ce qui doit être compris, mémorisé ou surveillé.</p>
+    <div class="features">
+      <div class="feature"><div class="icon">📖</div><strong>DÉFINITION</strong><p>Énoncé rigoureux + reformulation simple</p></div>
+      <div class="feature"><div class="icon">📐</div><strong>THÉORÈME</strong><p>Résultat à connaître, son sens, ses conditions</p></div>
+      <div class="feature"><div class="icon">📝</div><strong>MÉTHODE</strong><p>Étape par étape, comment commencer et terminer</p></div>
+      <div class="feature"><div class="icon">✏️</div><strong>EXEMPLE CORRIGÉ</strong><p>Analyse, calculs justifiés, résultat, vérification</p></div>
+      <div class="feature"><div class="icon">⚠️</div><strong>ATTENTION</strong><div></div><p>Signale les pièges et confusions fréquentes</p></div>
+      <div class="feature"><div class="icon">✅</div><strong>COMMENT VÉRIFIER</strong><p>Un moyen concret de contrôler le résultat</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">Les 5 questions fondamentales</h2>
+    <p class="section-sub">À chaque notion, ce manuel répond aux mêmes cinq questions — elles transforment un cours à mémoriser en savoir réellement utilisable le jour de l'examen.</p>
+    <div class="grid">
+      <div class="card"><h3>1. Qu'est-ce que c'est ?</h3><p>Une définition rigoureuse et une reformulation simple.</p></div>
+      <div class="card"><h3>2. Pourquoi est-ce important ?</h3><p>Le problème que la notion résout et son utilité.</p></div>
+      <div class="card"><h3>3. Comment ça fonctionne-t-il ?</h3><p>Les propriétés, leur sens et leurs conditions.</p></div>
+      <div class="card"><h3>4. Comment l'utiliser dans un exercice ?</h3><p>Des méthodes numérotées et des exemples entièrement corrigés.</p></div>
+      <div class="card"><h3>5. Comment savoir si mon résultat est correct ?</h3><p>Des encadrés « Comment vérifier mon résultat ? » régulièrement rappelés.</p></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Arvexa School — VESTORA AI COUNCIL · Année scolaire 2025-2026</p>
+    <p>Plateforme : <a href="https://vestora-ai-council.vercel.app">vestora-ai-council.vercel.app</a></p>
+  </footer>
+</body>
+</html>
